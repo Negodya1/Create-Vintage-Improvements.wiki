@@ -25,7 +25,8 @@ Snow vibrating recipe
 ```
 {
 	"type":"vintageimprovements:vibrating",
-	"ingredients": [ {
+	"ingredients": [ 
+		{
 			"item": "minecraft:snow"
 		}
 	],
