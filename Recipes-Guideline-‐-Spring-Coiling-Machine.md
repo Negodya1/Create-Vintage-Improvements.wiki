@@ -20,7 +20,7 @@ list of conditions
 
 # example
 
-Rose Quartz polishing recipe
+Ostrum Rod coiling recipe
 
 ```
 {
