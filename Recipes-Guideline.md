@@ -1,3 +1,7 @@
+# General
+
+You can add/change/remove recipes via [minecraft modpack system](https://minecraft.fandom.com/wiki/Data_pack)
+
 # Machines links
 
 [Belt Grinder](https://github.com/Negodya1/Create-Vintage-Improvements/wiki/Recipes-Guideline-%E2%80%90-Grinder-Polishing)
