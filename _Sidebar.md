@@ -9,3 +9,5 @@
 [Vibrating Table](https://github.com/Negodya1/Create-Vintage-Improvements/wiki/Recipes-Guideline-%E2%80%90-Vibrating-Table)
 
 [Centrifuge](https://github.com/Negodya1/Create-Vintage-Improvements/wiki/Recipes-Guideline-%E2%80%90-Centrifuge)
+
+[Curving Press](https://github.com/Negodya1/Create-Vintage-Improvements/wiki/Recipes-Guideline-%E2%80%90-Curving-Press)
