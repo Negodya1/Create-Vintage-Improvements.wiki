@@ -20,7 +20,7 @@ list of conditions
 
 # example
 
-Snow vibrating recipe
+Mud centrifugation recipe
 
 ```
 {
