@@ -28,6 +28,10 @@ in range 0-3
 
 3 - high speed (more then 64 RPM)
 
+# conditions - optional
+
+list of conditions
+
 # example
 
 Rose Quartz polishing recipe
