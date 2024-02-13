@@ -1,1 +1,1 @@
-Welcome to the Create-Vintage-Improvements wiki!
+Welcome to the Create: Vintage Improvements wiki!
