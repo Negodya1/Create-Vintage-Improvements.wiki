@@ -14,3 +14,5 @@ You can add/change/remove recipes via [minecraft modpack system](https://minecra
 
 [Centrifuge](https://github.com/Negodya1/Create-Vintage-Improvements/wiki/Recipes-Guideline-%E2%80%90-Centrifuge)
 
+[Curving Press](https://github.com/Negodya1/Create-Vintage-Improvements/wiki/Recipes-Guideline-%E2%80%90-Curving-Press)
+
