@@ -14,6 +14,10 @@ list of items or/and fluids
 
 default value = 100
 
+# minimalRPM - optional
+
+default value = 100
+
 # conditions - optional
 
 list of conditions
