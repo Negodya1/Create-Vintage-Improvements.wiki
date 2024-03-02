@@ -4,13 +4,23 @@ vintageimprovements:vacuumizing
 
 # ingredients
 
-list of items or/and tags
+list of items, tags or/and fluids
 
 # results
 
-list of items
+list of items or/and fluids
 
-_Despite the fact that the Vacuum Chamber is Basin processinng block, it can't work with fluids in current version of the mod_
+# secondaryFluidInputs - optional
+
+Index of fluid ingredient, that must be inserted inside the Compressor to process
+
+default value = -1 (disabled)
+
+# secondaryFluidResults - optional
+
+Index of fluid result, that appear inside the Compressor
+
+default value = -1 (disabled)
 
 # processingTime - optional
 
