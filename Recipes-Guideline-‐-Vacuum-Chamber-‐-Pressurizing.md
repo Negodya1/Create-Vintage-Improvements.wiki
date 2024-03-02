@@ -26,7 +26,7 @@ default value = -1 (disabled)
 
 default value = 20
 
-# heatRequirement
+# heatRequirement - optional
 
 Heat or overheat requirements
 
