@@ -22,7 +22,7 @@ Index of fluid result, that appear inside the Compressor
 
 default value = -1 (disabled)
 
-# heatRequirement
+# heatRequirement - optional
 
 Heat or overheat requirements
 
