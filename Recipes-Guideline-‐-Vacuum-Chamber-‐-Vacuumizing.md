@@ -22,6 +22,10 @@ Index of fluid result, that appear inside the Compressor
 
 default value = -1 (disabled)
 
+# heatRequirement
+
+Heat or overheat requirements
+
 # processingTime - optional
 
 default value = 20
