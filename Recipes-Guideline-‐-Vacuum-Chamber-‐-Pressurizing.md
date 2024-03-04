@@ -1,6 +1,6 @@
 # type 
 
-vintageimprovements:vacuumizing
+vintageimprovements:pressurizing
 
 # ingredients
 
