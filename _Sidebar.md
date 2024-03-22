@@ -17,3 +17,5 @@
 [Centrifuge](https://github.com/Negodya1/Create-Vintage-Improvements/wiki/Recipes-Guideline-%E2%80%90-Centrifuge)
 
 [Curving Press](https://github.com/Negodya1/Create-Vintage-Improvements/wiki/Recipes-Guideline-%E2%80%90-Curving-Press)
+
+[Helve Hammer](https://github.com/Negodya1/Create-Vintage-Improvements/wiki/Recipes-Guideline-%E2%80%90-Helve-Hammer)
