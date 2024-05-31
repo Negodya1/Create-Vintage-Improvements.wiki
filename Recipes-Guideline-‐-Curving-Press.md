@@ -24,7 +24,7 @@ Defines curving head, which is used for craft
 
 # itemAsHead - optional
 
-Defines item, which used as custom curving head, in priority over mode
+Defines item, which used as custom curving head, in priority over mode. Item must have vintageimprovements:curving_heads tag
 
 # conditions - optional
 
