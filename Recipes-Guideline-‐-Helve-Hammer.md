@@ -4,21 +4,25 @@ vintageimprovements:hammering
 
 # ingredients
 
-list of items and/or tags
+List of items and/or tags
 
 # results
 
-list of items
+List of items
 
 # hammerBlows - optional
 
-how much hammer blows needed to finish a recipe
+How much hammer blows needed to finish a recipe
 
-default value = 1
+Default value = 1
+
+# anvilBlock - optional
+
+Defines block, which used instead of anvil. Block item must have vintageimprovements:custom_hammering_blocks tag
 
 # conditions - optional
 
-list of conditions
+List of conditions
 
 # example
 
