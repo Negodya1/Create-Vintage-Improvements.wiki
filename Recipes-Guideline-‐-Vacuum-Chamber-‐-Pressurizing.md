@@ -10,13 +10,13 @@ list of items, tags or/and fluids
 
 list of items or/and fluids
 
-# secondaryFluidInputs - optional
+# secondaryFluidInput - optional
 
 Index of fluid ingredient, that must be inserted inside the Compressor to process
 
 default value = -1 (disabled)
 
-# secondaryFluidResults - optional
+# secondaryFluidOutput - optional
 
 Index of fluid result, that appear inside the Compressor
 
